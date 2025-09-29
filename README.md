@@ -3,26 +3,26 @@
 <p align="left">
     <a href="https://github.com/gsorianosouza?tab=repositories&sort=stargazers">
         <img 
-          alt="ESTRELAS" 
-          title="Total de estrelas GitHub" 
-          src="https://custom-icon-badges.demolab.com/github/stars/gsorianosouza?color=55960c&style=for-the-badge&labelColor=488207&logo=star&label=estrelas"
+            alt="ESTRELAS" 
+            title="Total de estrelas GitHub" 
+            src="https://custom-icon-badges.demolab.com/github/stars/gsorianosouza?color=55960c&style=for-the-badge&labelColor=488207&logo=star&label=estrelas"
         />
     </a>
   <br>
     <a href="https://github.com/gsorianosouza?tab=followers">
         <img 
-          alt="SEGUIDORES" 
-          title="Me siga no GitHub" 
-          src="https://custom-icon-badges.demolab.com/github/followers/gsorianosouza?color=236ad3&labelColor=1155ba&style=for-the-badge&logo=github&label=Seguidores&logoColor=white"
+            alt="SEGUIDORES" 
+            title="Me siga no GitHub" 
+            src="https://custom-icon-badges.demolab.com/github/followers/gsorianosouza?color=236ad3&labelColor=1155ba&style=for-the-badge&logo=github&label=Seguidores&logoColor=white"
         />
     </a>
 <br>
-    <a href="">
-      <img
-        alt="LINKEDIN"
-        title="Se conecte comigo no Linkedin!"
-        src="https://www.linkedin.com/in/gabriel-soriano-33a42b2b1/"
-        target="_blank"
+    <a href="https://www.linkedin.com/in/gabriel-soriano-33a42b2b1/">
+        <img
+            alt="LINKEDIN"
+            title="Se conecte comigo no Linkedin!"
+            src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white"
+            target="_blank"
 </p>
 
 ---
