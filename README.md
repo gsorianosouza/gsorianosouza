@@ -21,7 +21,7 @@
       <img
         alt="LINKEDIN"
         title="Se conecte comigo no Linkedin!"
-        src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white"
+        src="https://www.linkedin.com/in/gabriel-soriano-33a42b2b1/"
         target="_blank"
 </p>
 
